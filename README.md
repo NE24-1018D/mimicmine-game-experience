@@ -4,7 +4,7 @@
 
 ## ダウンロード
 
-[最新版 0.4.41 のZIPをダウンロード](https://github.com/NE24-1018D/mimicmine-game-experience/releases/download/v0.4.41-game-experience/mimicmine-game-experience-0.4.41-macos-arm64.zip)
+[最新版 0.4.43 のZIPをダウンロード](https://github.com/NE24-1018D/mimicmine-game-experience/releases/download/v0.4.43-game-experience/mimicmine-game-experience-0.4.43-macos-arm64.zip)
 
 Apple Silicon搭載Mac、macOS 14以降で使用してください。ZIPを展開し、`MimicMine Game Experience.app` を「アプリケーション」に移動します。初回はControlキーを押しながらアプリをクリックし、「開く」を選びます。開けない場合は一度起動を試みた後、システム設定の「プライバシーとセキュリティ」から「このまま開く」を選んでください。カメラ・マイクの許可が必要です。
 
